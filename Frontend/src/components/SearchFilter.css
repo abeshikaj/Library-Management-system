@@ -1,0 +1,123 @@
+.search-filter-container {
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 1.5rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+  margin-bottom: 2rem;
+}
+
+.filter-section {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.filter-section:last-child {
+  margin-bottom: 0;
+}
+
+.search-form, .filter-form {
+  display: flex;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 250px;
+}
+
+.search-input, .filter-input {
+  flex: 1;
+  padding: 0.75rem;
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: all 0.3s;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.search-input:focus, .filter-input:focus {
+  outline: none;
+  border-color: rgba(76, 175, 80, 0.6);
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.2);
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  background: transparent;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  white-space: nowrap;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 2px solid;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-search {
+  border-color: #4CAF50;
+  color: #2E7D32;
+}
+
+.btn-search:hover {
+  background: rgba(76, 175, 80, 0.1);
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+.btn-filter {
+  border-color: #2196F3;
+  color: #1565C0;
+}
+
+.btn-filter:hover {
+  background: rgba(33, 150, 243, 0.1);
+  box-shadow: 0 4px 15px rgba(33, 150, 243, 0.3);
+}
+
+.btn-sort {
+  border-color: #FF9800;
+  color: #E65100;
+}
+
+.btn-sort:hover {
+  background: rgba(255, 152, 0, 0.1);
+  box-shadow: 0 4px 15px rgba(255, 152, 0, 0.3);
+}
+
+.btn-clear {
+  border-color: #757575;
+  color: #424242;
+}
+
+.btn-clear:hover {
+  background: rgba(117, 117, 117, 0.1);
+  box-shadow: 0 4px 15px rgba(117, 117, 117, 0.3);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .filter-section {
+    flex-direction: column;
+  }
+  
+  .search-form, .filter-form {
+    width: 100%;
+    min-width: unset;
+  }
+}
